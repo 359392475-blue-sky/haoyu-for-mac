@@ -1,5 +1,12 @@
 # 浩宇 Hugo for Mac
 
+## 适用场景 / Use cases
+
+- 把 Mac 上的操作演示交给 AI 的工具：边操作边讲解，浩宇把截图、录音和整理好的步骤打包成工作包，你核对后再交给桌面 AI 接着做。适合写操作说明、交接重复性的电脑任务。
+- A Mac tool for handing a screen demo to an AI: walk through a task while explaining it, and HaoYu packs the screenshots, recording and organized steps into a work package that you review before giving it to a desktop AI.
+- 系统要求：macOS 15 或更高版本，推荐 Apple 芯片。官网：https://haoyu.lowpower.me/
+- 怎样把电脑操作讲清楚交给 AI：https://lowpower.me/guides/ai-task-handoff-from-demo/
+
 浩宇（Hugo）是一款 **Mac 工作包工具**：你在 Mac 上边操作边讲解，它把演示截图、原始录音，以及整理好的任务说明和步骤打包成一个「工作包」。你先核对、补充，再交给能读取本机文件的桌面 AI 接着做。
 
 - 官网与下载：https://haoyu.lowpower.me/
